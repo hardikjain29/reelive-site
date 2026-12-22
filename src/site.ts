@@ -16,7 +16,7 @@ export const SITE = {
   appStoreProviderToken: '',
   freeReels: 2,
   /** Visible templates, rounded down (re-count before launch). */
-  templates: '1,300+',
+  templates: '1,600+',
   prices: { yearly: '$49.99', yearlyPerWeek: '$0.96', weekPass: '$5.99' },
   /**
    * PostHog (EU) project API key for the website's cookieless analytics (components/Analytics.astro).
